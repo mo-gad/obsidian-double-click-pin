@@ -1,0 +1,9 @@
+{
+  "id": "double-click-pin",
+  "name": "Double Click Pin",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Double-click a tab to pin or unpin it.",
+  "author": "Mohit Gadkari",
+  "isDesktopOnly": false
+}
